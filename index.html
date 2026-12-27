@@ -44,10 +44,10 @@ nav .links a{text-decoration:none;opacity:.9;padding:10px 0}
 .hero .sub{font-family:Marcellus,serif;color:var(--gold);font-size:clamp(19px,2.2vw,24px);margin:14px 0 18px}
 .hero p{max-width:34em;opacity:.92;margin:0 0 28px}
 .hero .ghost{background:transparent;color:#fbeee0;border:1.5px solid #e7b53c99;margin-left:10px}
-.hero svg{width:100%;height:auto;max-height:520px}
+.heroimg{margin:0}.heroimg img{display:block;width:100%;height:auto;border-radius:20px;border:2px solid #e7b53c66;box-shadow:0 20px 50px #0006}.heroimg figcaption{font-size:13px;opacity:.7;margin-top:8px}
 .gi{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:22px;border-top:1px solid #ffffff26}
 .gi div{font-size:14px;opacity:.85}.gi b{display:block;font-family:Marcellus,serif;font-size:26px;color:var(--gold);font-weight:400;opacity:1}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-height:340px}.hero .ghost{margin:12px 0 0}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .ghost{margin:12px 0 0}}
 </style>
 <header class="hero band" id="top"><div class="wrap">
   <div>
@@ -62,33 +62,7 @@ nav .links a{text-decoration:none;opacity:.9;padding:10px 0}
       <div><b>Handmade</b>one piece at a time</div>
     </div>
   </div>
-  <svg viewBox="0 0 420 440" role="img" aria-label="Hand-painted wooden parrot on a carved stand">
-    <defs>
-      <linearGradient id="pb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fc46e"/><stop offset="1" stop-color="#1f7a3f"/></linearGradient>
-      <linearGradient id="st" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2c75a"/><stop offset="1" stop-color="#b9861f"/></linearGradient>
-    </defs>
-    <circle cx="225" cy="200" r="170" fill="#ffffff0f"/>
-    <circle cx="225" cy="200" r="120" fill="#ffffff0a"/>
-    <ellipse cx="215" cy="420" rx="120" ry="12" fill="#00000040"/>
-    <path d="M140 400h150l-18-40h-114z" fill="url(#st)"/>
-    <rect x="150" y="352" width="130" height="12" rx="6" fill="#d9a63a"/>
-    <path d="M160 402h110" stroke="#8a5f12" stroke-width="3"/>
-    <circle cx="180" cy="381" r="5" fill="#6b0f1a"/><circle cx="215" cy="381" r="5" fill="#2f8f4e"/><circle cx="250" cy="381" r="5" fill="#6b0f1a"/>
-    <rect x="205" y="300" width="14" height="56" fill="#b9861f"/>
-    <path d="M150 300 Q215 290 290 300" stroke="#8a5f12" stroke-width="10" stroke-linecap="round" fill="none"/>
-    <path d="M232 296 C200 330 170 380 150 420 L186 418 C200 380 225 340 250 300z" fill="#1f6fb2"/>
-    <path d="M240 298 C225 340 214 380 212 424 L238 420 C240 380 248 340 258 300z" fill="#e8452c"/>
-    <path d="M250 110 C190 110 160 170 170 230 C178 280 215 305 255 300 C300 294 320 250 312 200 C304 150 290 112 250 110z" fill="url(#pb)"/>
-    <path d="M190 190 C175 240 200 290 250 296 C215 270 205 230 210 190z" fill="#17602f"/>
-    <path d="M205 200 C215 235 235 262 268 272" stroke="#f2c75a" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M200 225 C214 255 236 274 262 282" stroke="#e8452c" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <circle cx="262" cy="70" r="54" fill="#4fc46e"/>
-    <path d="M215 85 C228 120 260 128 290 112" stroke="#e8452c" stroke-width="7" fill="none" stroke-linecap="round"/>
-    <path d="M296 58 C336 60 346 92 320 112 C318 96 306 88 290 88z" fill="#e8452c"/>
-    <path d="M300 92 C312 96 318 104 318 112 C306 108 298 102 292 96z" fill="#7a1010"/>
-    <circle cx="275" cy="58" r="13" fill="#fff8e6"/><circle cx="278" cy="58" r="6" fill="#1a0b0e"/><circle cx="280" cy="56" r="2" fill="#fff"/>
-    <path d="M222 40 C232 24 252 18 268 20" stroke="#8ee09f" stroke-width="5" fill="none" stroke-linecap="round"/>
-  </svg>
+  <figure class="heroimg"><img src="hero-banner.jpg" alt="Hand-painted Nirmal wooden peacock, parrot, horse, tiger, elephant and deer on a table"><figcaption>Illustration. Actual pieces may vary.</figcaption></figure>
 </div></header>
 
 <style>
